@@ -13,6 +13,7 @@ Purchase order → **MIGO** (goods receipt) → **MIRO** (invoice verification) 
 - [F110 — Automatic Payment Program](guides/f110-automatic-payments.md): run payment proposals and pay open vendor items.
 - [SPRO / OBYC / Z01 configuration (ES)](guides/spro-obyc-z01-config-es.md): P2P overview, account determination and a custom movement type, in Spanish.
 - [QAS test checklist for Z01/Z02 (ES)](guides/qas-checklist-z01-es.md): test cases before moving the transport to production.
+- [Landed cost / landeo (ES)](guides/landed-cost-es.md): planned and unplanned delivery costs in PO and MIRO.
 
 ## Who this is for
 
